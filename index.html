@@ -475,8 +475,9 @@ html.js .page.seen > .card{-webkit-animation:softin .5s ease both;animation:soft
     syncState();
   },160); });
 
-  /* ===== 自动播放：每页停留 AUTO_MS 自动滑到下一页；手指一碰立刻暂停，松手 7 秒后接着走；最后一页停住 ===== */
-  var AUTO_MS=4500, autoTimer=0, autoHold=0;
+  /* ===== 自动播放：每页停留 AUTO_MS（毫秒）自动滑到下一页；手指一碰立刻暂停，松手 7 秒后接着走；最后一页停住 =====
+     嫌每页停得久 / 短，只改下面这一个数：3000 = 3 秒 */
+  var AUTO_MS=3000, autoTimer=0, autoHold=0;
   function clearAuto(){
     if(autoTimer){clearTimeout(autoTimer);autoTimer=0;}
     if(autoHold){clearTimeout(autoHold);autoHold=0;}
